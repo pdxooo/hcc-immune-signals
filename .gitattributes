@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.xlsx binary
+*.txt text eol=lf
+analysis/revision/code/*.py -text
